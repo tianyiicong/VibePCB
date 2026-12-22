@@ -1,12 +1,24 @@
 # VibePCB
 
-[简体中文](README.zh-CN.md) · **v0.1.0-alpha** · Codex · JLCEDA Pro · [MITNC-1.0](LICENSE)
+[简体中文](README.zh-CN.md) · **v0.2.0-alpha** · Codex · JLCEDA Pro · [MITNC-1.0](LICENSE)
 
 Ask Codex a board question in plain language. Start with `$pcb` or pick one of 12 focused skills. Try a real pin-map comparison offline before connecting an editor.
 
 > **Try this in Codex**
 >
 > $pcb Compare the two revisions in examples/esp32-led. Which firmware setting might need to change? Stay read-only.
+
+## v0.2 · GPT-6.3 Astra
+
+[Project walkthrough](docs/projects.md) · [Benchmark and limitations](evals/README.md) · [Astra profile](profiles/gpt-6.3-astra.md)
+
+On three paired synthetic export reviews the precompiled brief reduced median time from 26.52 s to 13.08 s versus v0.1, with all answers correct. The router alone was slower in a separate trial. See the benchmark above for scope and raw counts.
+
+Use `$pcb` for interactive work. For repeatable export reviews, run the local analyzer first. Preview a brief with the command below. Only append `--run` when the project is approved for a model call.
+
+```sh
+python3 tools/astra.py examples/esp32-led/project.json "Explain the mismatches and propose the next test."
+```
 
 ## Quick start
 

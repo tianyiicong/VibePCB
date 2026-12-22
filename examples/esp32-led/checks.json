@@ -1,0 +1,10 @@
+{
+  "erc": {
+    "status": "pass",
+    "board_sha256": "85ab6a30e925889e130468e05989b2cd79b66795b286e5a3a37ce65e885559c6"
+  },
+  "drc": {
+    "status": "pass",
+    "board_sha256": "175d2e3c917aa81ee358a448a86fdb88c8985f7ef4a7e91971136272d6e6629b"
+  }
+}

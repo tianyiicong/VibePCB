@@ -5,6 +5,8 @@ description: VibePCB entry point for PCB projects, from a first idea through bri
 
 # VibePCB
 
+For GPT-6.3 Astra or a project.json task, read the profile in ../pcb-tools/gpt-6.3-astra.md (source checkout: ../../profiles/gpt-6.3-astra.md). For offline project queries use this directly and skip specialist loading unless domain judgment is needed.
+
 Respond in the user's language. Explain terms using the actual board. Identify the requested scope and revision from the request, files and available sessions. Never guess among conflicting revisions. For discussion, reviews and cost estimates stay read-only.
 
 Choose the smallest relevant workflow below. Read its sibling ../pcb-<suffix>/SKILL.md relative to this skill and perform the work. Do not recursively invoke this router. If missing, report the missing skill and continue what can be verified directly.

@@ -8,7 +8,7 @@ import shutil
 import sys
 import tempfile
 
-VERSION = "0.1.0-alpha"
+VERSION = "0.2.0-alpha"
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "skills"
 NAMES = ["pcb"] + ["pcb-" + s for s in
@@ -62,9 +62,11 @@ def manage(action, target):
             for name in NAMES:
                 dest = new / name
                 for rel in ["SKILL.md", "agents/openai.yaml"] + (
-                        ["scripts/doctor.py", "scripts/inspect_board.py"] if name == "pcb-tools" else []):
+                        ["scripts/doctor.py", "scripts/inspect_board.py", "scripts/board.py"] if name == "pcb-tools" else []):
                     (dest / rel).parent.mkdir(parents=True, exist_ok=True)
                     shutil.copyfile(SOURCE / name / rel, dest / rel)
+                if name == "pcb-tools":
+                    shutil.copyfile(ROOT / "profiles/gpt-6.3-astra.md", dest / "gpt-6.3-astra.md")
                 shutil.copyfile(ROOT / "LICENSE", dest / "LICENSE")
                 files[name] = snapshot(dest)
             (new / manifest.name).write_text(json.dumps(dict(version=VERSION, skills=files)), encoding="utf-8")

@@ -1,8 +1,20 @@
 # VibePCB
 
-[English](README.md) · **v0.1.0-alpha** · Codex · 嘉立创 EDA 专业版 · [MITNC-1.0](LICENSE)
+[English](README.md) · **v0.2.0-alpha** · Codex · 嘉立创 EDA 专业版 · [MITNC-1.0](LICENSE)
 
 在 Codex 里输入 `$pcb`，说出你正在做什么、遇到了什么问题。它会从 12 个专项技能里选择相应流程。第一次使用可以先做一个不用打板、也不用打开 EDA 的小实验。
+
+## v0.2 · GPT-6.3 Astra
+
+[项目清单与操作示例](docs/projects.md) · [对照实验与局限](evals/README.md) · [Astra 工作配置](profiles/gpt-6.3-astra.md)
+
+三份配对合成网表审查中，预计算路径与 v0.1 均全对，耗时中位数从 26.52 秒降至 13.08 秒。另一批试验中仅调整技能入口反而更慢。适用范围和原始计数见上方对照实验。
+
+日常交互继续用 `$pcb`。重复审查网表时，可先在本地算出引脚、固件和贴装差异，再让模型解释。以下命令仅预览摘要，确认工程允许提交给模型后再加 `--run`。
+
+```sh
+python3 tools/astra.py examples/esp32-led/project.json "解释这些变化的影响，推荐下一项验证。"
+```
 
 ## 五分钟体验
 

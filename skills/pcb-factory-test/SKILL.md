@@ -11,11 +11,5 @@ description: 为 ESP32 板卡生成独立 ESP-IDF 自检程序、工装测试和
 
 输出串口摘要和 JSON，含板号、设备标识、固件版本、用例、预期、实测、PASS/FAIL/SKIP/MANUAL 和原因。必测未完成不能整机合格。按项目 ESP-IDF 环境实际编译并测试报告聚合、超时和故障分支，区分编译、模拟和实测。
 
-用用户的语言给初学者说明结论、影响和下一步，术语结合本板位号解释。只做所请求阶段。讨论、审计、估价只读。关键参数核完整型号官方资料与章节，分清事实、推算、未验证。保留用户修改，写设计前留可恢复副本，修改后读回差异。不要擅自烧录、下单、上传工程或发消息。
-
-## 嘉立创专业版操作
-
-- 按指定版本定位 .eprj3 及同目录 sch、pcb、原理图网表.json、校验和工程导出。多版并存不按最新猜。只需资料时离线读取。需要时用同级技能目录 pcb-tools/scripts/inspect_board.py 读取导出网表，不能代替实时同步检查。
-- 用 MCP 时先 LCEDA_Pro_help({})，再 discover 查路径、help({path}) 查参数、LCEDA_Pro_call({path,input}) 执行。session.list 查 alive，会话路径为空时核实工程和文档 ID，禁止仅凭标题写入。目录工程双向同步，避免编辑器和磁盘并写。审计需重铺或保存时只在隔离副本执行。不关闭用户窗口、不切全局模式。
-- 在同级 pcb-tools 目录运行 python3 scripts/doctor.py，确认 CLI 位置后以实际路径替换示例中的程序名。CLI 示例 `LCEDA-Pro format validate --file "源文件绝对路径"`，对 .esch2/.epcb2 逐文件使用。MCP 对应 format.validate 输入 file。检查外层 ok 和 CLI value.ok 或 MCP data.ok，保留警告及跨文件未核引用。参数以当前帮助为准。失败可换另一通道，不能降级规则。
-- 格式校验只查文件结构。需电气和布线检查时用 doc.api 核对 sch_Drc、pcb_Drc 方法及参数和当前脚本执行接口，确认文档、全页范围、严格规则与飞线总量。分列执行结果、历史记录与实物未测项。
+以用户语言说明证据和未验证项。审计只读，修改前保留副本，改后读回。不要擅自上传、烧录或下单。
+Astra 或 project.json 任务按需读取同级 pcb-tools/gpt-6.3-astra.md（源码目录见 ../../profiles/gpt-6.3-astra.md）。操作 EDA 前读取 pcb-tools/SKILL.md 的会话和验证规则。

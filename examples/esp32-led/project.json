@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "revision": "LED-B",
+  "previous": "a.json",
+  "preview": "envelopes.json",
+  "board": "b.json",
+  "firmware": "bindings.json",
+  "assembly": "assembly.json",
+  "checks": "checks.json",
+  "required": ["erc", "drc", "bench"],
+  "goals": ["Toggle the LED"],
+  "constraints": {"supply": "not specified"},
+  "decisions": ["Move the LED branch to GPIO5. Firmware review pending."]
+}
