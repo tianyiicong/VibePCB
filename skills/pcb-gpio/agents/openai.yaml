@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 引脚与固件核对"
+  short_description: "嘉立创专业版 · 核查 ESP32 启动烧录、GPIO 分配和 ESP-IDF 软硬件一致性。"
+  default_prompt: "使用 $pcb-gpio 对比指定板卡网表和当前固件，找出启动和外设冲突。"

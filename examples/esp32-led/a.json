@@ -1,0 +1,54 @@
+{
+  "version": "2.0.0",
+  "components": {
+    "U1": {
+      "props": {
+        "Designator": "U1"
+      },
+      "pinInfoMap": {
+        "4": {
+          "number": "4",
+          "net": "GPIO4"
+        },
+        "5": {
+          "number": "5",
+          "net": "GPIO5"
+        },
+        "G": {
+          "number": "G",
+          "net": "GND"
+        }
+      }
+    },
+    "R1": {
+      "props": {
+        "Designator": "R1"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GPIO4"
+        },
+        "2": {
+          "number": "2",
+          "net": "LED_A"
+        }
+      }
+    },
+    "D1": {
+      "props": {
+        "Designator": "D1"
+      },
+      "pinInfoMap": {
+        "A": {
+          "number": "A",
+          "net": "LED_A"
+        },
+        "K": {
+          "number": "K",
+          "net": "GND"
+        }
+      }
+    }
+  }
+}

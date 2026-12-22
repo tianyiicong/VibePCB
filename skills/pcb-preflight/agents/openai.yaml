@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 打板前审查"
+  short_description: "嘉立创专业版 · 只读核验嘉立创打样、试产或量产证据，给出放行建议。"
+  default_prompt: "使用 $pcb-preflight 检查目标版本能否少量打样，列明阻断项和未验证项。"

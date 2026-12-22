@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 独立设计审查"
+  short_description: "嘉立创专业版 · 只读审查原理图、PCB、BOM 或逆向验收，查错、复核依据和失效风险。"
+  default_prompt: "使用 $pcb-review 只读检查指定版本，列出最可能导致返工的问题。"

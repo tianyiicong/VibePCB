@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 缩板与结构"
+  short_description: "嘉立创专业版 · 优化 PCB 尺寸、接口空间、装配高度和单双面贴装取舍。"
+  default_prompt: "使用 $pcb-compact 评估能否缩小板面积 15%，先给尺寸和风险。"

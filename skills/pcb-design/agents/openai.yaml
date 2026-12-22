@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 产品方案与原理图"
+  short_description: "嘉立创专业版 · 从产品需求选架构、选型、分配 ESP32 GPIO，设计嘉立创原理图或新板。"
+  default_prompt: "使用 $pcb-design 为称重语音终端设计一版可打样的硬件方案。"

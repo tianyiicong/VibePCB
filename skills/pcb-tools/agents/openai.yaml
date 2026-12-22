@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 开发环境与自动化"
+  short_description: "嘉立创专业版 · 探测嘉立创 EDA 专业版 MCP、桌面 CLI、工程网表和 PCB 自动化能力。"
+  default_prompt: "使用 $pcb-tools 只读检查本机嘉立创工具链和目标工程，列出可自动化的步骤。"

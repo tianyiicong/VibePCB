@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibePCB · PCB 开发助手"
+  short_description: "从产品想法到打样和调试，自动选择合适的嘉立创专业版 PCB 技能"
+  default_prompt: "使用 $pcb 判断当前工程阶段，给出下一步和可验证的结果。"

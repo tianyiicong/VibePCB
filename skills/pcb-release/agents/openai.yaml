@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 制板与贴装资料"
+  short_description: "嘉立创专业版 · 导出并复核嘉立创 Gerber、钻孔、BOM、坐标及版本化生产包。"
+  default_prompt: "使用 $pcb-release 生成本版制板和贴装包，核对位号、方向和文件校验值。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 工业可靠性与称重"
+  short_description: "嘉立创专业版 · 分析工厂抗干扰、供电峰值、称重跳变、漏计重计和长期失效。"
+  default_prompt: "使用 $pcb-industrial 评估屏幕、语音和无线同时工作时的称重与供电风险。"

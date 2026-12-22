@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 布局与布线"
+  short_description: "嘉立创专业版 · 在嘉立创专业版执行 PCB 布局、布线、铺铜和布通复核。"
+  default_prompt: "使用 $pcb-layout 按确认的板框和接口完成布局并检查走线。"

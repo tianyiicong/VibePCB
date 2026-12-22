@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 出厂自检固件"
+  short_description: "嘉立创专业版 · 为 ESP32 板卡生成独立 ESP-IDF 自检程序、工装测试和老化报告。"
+  default_prompt: "使用 $pcb-factory-test 按本版引脚编写独立自检固件并编译，先不烧录。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB · 上电与故障定位"
+  short_description: "嘉立创专业版 · 指导新手低压板首次上电、烧录失败、重启、通信和现场故障定位。"
+  default_prompt: "使用 $pcb-debug 带我一步步验证新板，先做断电检查。"
